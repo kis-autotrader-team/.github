@@ -33,9 +33,9 @@
 | 문서 | 내용 |
 |---|---|
 | [README (팀 규칙)](https://github.com/kis-autotrader-team/kis-stock-autotrader#readme) | 커밋·PR·주석·명세서·작업보고·비밀값 규칙 |
-| [설계 정리](https://github.com/kis-autotrader-team/kis-stock-autotrader/blob/main/docs/설계_정리.md) | 클라이언트, MVP, 시나리오, 기술스택, 일정, 참고 샘플 조사 |
-| [개발 환경](https://github.com/kis-autotrader-team/kis-stock-autotrader/blob/main/docs/개발환경.md) | 두 사람이 맞추는 버전, 설치 순서, 공통 코딩 규칙 |
-| [역할 분담](https://github.com/kis-autotrader-team/kis-stock-autotrader/blob/main/docs/역할분담.md) | 모듈별 담당과 완료 기준, 인터페이스 합의 목록 |
+| [설계 정리](https://github.com/kis-autotrader-team/kis-stock-autotrader/blob/main/docs/설계_정리_송승현.md) | 클라이언트, MVP, 시나리오, 기술스택, 일정, 참고 샘플 조사 |
+| [개발 환경](https://github.com/kis-autotrader-team/kis-stock-autotrader/blob/main/docs/개발환경_송승현.md) | 두 사람이 맞추는 버전, 설치 순서, 공통 코딩 규칙 |
+| [역할 분담](https://github.com/kis-autotrader-team/kis-stock-autotrader/blob/main/docs/역할분담_송승현.md) | 모듈별 담당과 완료 기준, 인터페이스 합의 목록 |
 | [명세서](https://github.com/kis-autotrader-team/kis-stock-autotrader/tree/main/docs/명세서) | 모듈별 입력·출력·예외 명세 |
 | [작업보고](https://github.com/kis-autotrader-team/kis-stock-autotrader/tree/main/docs/작업보고) | 서로에게 남기는 작업 기록 |
 
